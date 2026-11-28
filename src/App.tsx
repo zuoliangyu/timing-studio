@@ -385,6 +385,7 @@ function App() {
     <header className="topbar">
       <div className="brand"><span className="brand-mark"><Zap size={17} /></span><div><strong>Timing Studio</strong><small>论文级数字时序绘图</small></div></div>
       <div className="topbar-actions">
+        <a className="text-control" href="https://zuoliangyu.netlify.app/" title="返回主站：左岚的站点导航">← 返回主站</a>
         <div className="example-picker">
           <button className="text-control" aria-expanded={exampleOpen} aria-haspopup="menu" onClick={() => setExampleOpen(!exampleOpen)}>示例 <ChevronDown size={14} /></button>
           {exampleOpen && <div className="example-menu" role="menu">{Object.entries(examples).map(([name, value]) => <button role="menuitem" key={name} onClick={() => loadExample(value)}>{name}</button>)}</div>}
